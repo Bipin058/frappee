@@ -241,4 +241,17 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-
+# Hides most ERPNext and related non-HR modules
+# module_hide_list = [
+# 	"Accounts",
+# 	"Buying",
+# 	"Stock",
+# 	"Selling",
+# 	"Support",
+# 	"Assets",
+# 	"Quality Management",
+# 	"Projects",
+# 	# "HR",  # The core ERPNext HR Module
+# 	"Recruitment Portal",  # Based on your previous 'ls' output
+# 	"Custom",
+# ]
